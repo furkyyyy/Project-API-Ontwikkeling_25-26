@@ -1,0 +1,6 @@
+@MoviesAPI_Minimal_HostAddress = http://localhost:5108
+
+GET {{MoviesAPI_Minimal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
